@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/granite-alert)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/granite-alert.svg)](https://vaadin.com/directory/component/granite-alert)
-[![Build Status](https://jenkins.flowingcode.com/job/GraniteAlert-14-addon/badge/icon)](https://jenkins.flowingcode.com/job/GraniteAlert-14-addon)
+[![Build Status](https://github.com/FlowingCode/GraniteAlertAddon/actions/workflows/maven.yml/badge.svg)](https://github.com/FlowingCode/GraniteAlertAddon/actions/workflows/maven.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/granite-alert)](https://vaadin.com/directory/component/granite-alert)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/com.flowingcode.addons/granite-alert)
 
@@ -47,7 +47,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/GraniteAlertAddon/packages) (`https://maven.pkg.github.com/FlowingCode/GraniteAlertAddon`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
